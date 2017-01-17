@@ -6,3 +6,13 @@
 1. Generate a secret
 2. Show a QR code for the user to scan in
 3. Authenticate the token for the first time
+
+#### Generating a key
+
+Use Speakeasy's key generator to get a key.
+
+```javascript
+var secret = speakeasy.generateSecret();
+// Returns an object with secret.ascii, secret.hex, and secret.base32.
+// Also returns secret.otpauth_url, which we'll use later.
+```
