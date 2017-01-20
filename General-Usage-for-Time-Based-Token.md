@@ -129,8 +129,8 @@ var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret',
 
 // Use otpauthURL() to get a custom authentication URL for SHA512, issuer
 // and digits
-var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret',
-  algorithm: 'sha512', issuer:'Company', digits: 6 });
+var url = speakeasy.otpauthURL({ secret: secret.base32, label: 'Name of Secret',
+  algorithm: 'sha512', issuer:'Company', digits: 6, encoding: 'base32' });
 // otpauth://totp/Name%20of%20Secret?secret=<secret>&issuer=Company&algorithm=SHA512&digits=6
 
 // Pass URL into a QR code generator

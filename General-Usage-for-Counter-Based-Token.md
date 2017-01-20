@@ -96,11 +96,11 @@ var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret',
   algorithm: 'sha512', type: 'hotp', counter: 123456 });
 // otpauth://hotp/Name%20of%20Secret?secret=<secret>&counter=123456&algorithm=SHA512
 
-// Use otpauthURL() to get a custom authentication URL for SHA512, issuer,
-// counter and 6 digits
-var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret',
-  algorithm: 'sha512', issuer:'Company', digits: 6, type: 'hotp',
-  counter: 123456 });
+// Use otpauthURL() to get a custom authentication URL for base32, SHA512,
+// issuer, counter and 6 digits
+var url = speakeasy.otpauthURL({ secret: secret.base32, label: 'Name of Secret',
+  algorithm: 'sha512', issuer:'Company', digits: 6, type: 'hotp', end
+  counter: 123456, encoding: 'base32' });
 // otpauth://hotp/Name%20of%20Secret?secret=<secret>&issuer=Company&counter=123456&algorithm=SHA512&digits=6
 
 // Pass URL into a QR code generator
