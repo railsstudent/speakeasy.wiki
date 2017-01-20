@@ -1,4 +1,4 @@
-[[◄ Back (Two-Factor Usage)|Home]] `      ` [[Next (Verify The Token) ►|Verify The Token]]
+[[◄ Back (Two-Factor Usage) |Home]] `      ` [[Next (Verify The Token) ►|Verify The Token]]
 
 #### Displaying a QR code
 

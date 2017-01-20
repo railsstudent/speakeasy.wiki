@@ -1,4 +1,4 @@
-[[◄ Back (Verify The Token) ►|Verify The Token]] `      ` [[Next (General Usage for Counter-Based Token) ►|General Usage for Counter-Based Token]]
+[[◄ Back (Verify The Token) |Verify The Token]] `      ` [[Next (General Usage for Counter-Based Token) ►|General Usage for Counter-Based Token]]
 
 ####General Usage for Time-Based Token
 
