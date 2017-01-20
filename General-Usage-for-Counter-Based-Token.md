@@ -1,4 +1,4 @@
-[[◄ Back (General Usage for Counter-Based Token) ►|General Usage for Counter-Based Token]]
+[[◄ Back (General Usage for Time-Based Token) |General Usage for Time-Based Token]]
 
 ####General Usage for Counter-Based Token
 
@@ -137,25 +137,30 @@ var counter45 = speakeasy.hotp({ secret: secret, counter: 45 });
 // This will check all counter values from 42 to 52, inclusive
 speakeasy.hotp.verifyDelta({ secret: secret, counter: 42,
   token: counter42, window: 10 });
-// => { delta: 0 } because the given token at counter 42 is 0 steps away from the given counter 42
+// => { delta: 0 } because the given token at counter 42 is 0 steps away from
+// the given counter 42
 
 // Verify the secret at counter 45, but give a counter of 42 and a window of 10
 // This will check all counter values from 42 to 52, inclusive
 speakeasy.hotp.verifyDelta({ secret: secret, counter: 42,
   token: counter45, window: 10 });
-// => { delta: 3 } because the given token at counter 45 is 0 steps away from given counter 42
+// => { delta: 3 } because the given token at counter 45 is 0 steps away from
+// given counter 42
 
-// Not in window: specify a window of 1, which only tests counters 42 and 43, not 45
+// Not in window: specify a window of 1, which only tests counters 42 and 43,
+// not 45
 speakeasy.hotp.verifyDelta({ secret: secret, counter: 42,
   token: counter45, window: 1 });
 // => undefined
 
-// Shortcut to use verify() to simply return whether it is verified as within the window
+// Shortcut to use verify() to simply return whether it is verified as within
+// the window
 speakeasy.hotp.verify({ secret: secret, counter: 42,
   token: counter45, window: 10 });
 // => true
 
-// Not in window: specify a window of 1, which only tests counters 42 and 43, not 45
+// Not in window: specify a window of 1, which only tests counters 42 and 43,
+// not 45
 speakeasy.hotp.verify({ secret: secret, counter: 42,
   token: counter45, window: 1 });
 // => false

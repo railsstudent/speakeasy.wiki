@@ -155,14 +155,14 @@ The mechanics of TOTP windows are the same as for HOTP, as shown above, just wit
 ```javascript
 var secret = 'rNONHRni6BAk7y2TiKrv';
 
-// By way of example, we will force TOTP to return tokens at time 1453853945 and
-// at time 1453854005 (60 seconds ahead, or 2 steps ahead)
+// By way of example, we will force TOTP to return tokens at time 1453853945
+// and at time 1453854005 (60 seconds ahead, or 2 steps ahead)
 var token1 = speakeasy.totp({ secret: secret, time: 1453853945 }); // 625175
 var token3 = speakeasy.totp({ secret: secret, time: 1453854005 }); // 222636
 
-// We can check the time at token 3, 1453853975, with token 1, but use a window of 2
-// With a time step of 30 seconds, this will check all tokens from 60 seconds
-// before the time to 60 seconds after the time
+// We can check the time at token 3, 1453853975, with token 1, but use a window
+// of 2 With a time step of 30 seconds, this will check all tokens from 60
+// seconds before the time to 60 seconds after the time
 speakeasy.totp.verifyDelta({ secret: secret, token: token1, window: 2,
   time: 1453854005 });
 // => { delta: -2 }
