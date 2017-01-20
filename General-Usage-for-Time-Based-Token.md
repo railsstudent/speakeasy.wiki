@@ -2,13 +2,13 @@
 
 ####General Usage for Time-Based Token
 
-```js
+```javascript
 var speakeasy = require("speakeasy");
 ```
 
 #### Generating a key
 
-```js
+```javascript
 // Generate a secret key.
 var secret = speakeasy.generateSecret({length: 20});
 // secret key is 20 characters long
@@ -49,7 +49,7 @@ A TOTP is incremented every `step` time-step seconds. By default, the time-step
 is 30 seconds. You may change the time-step using the `step` option, with units
 in seconds.
 
-```js
+```javascript
 // Verify a given token is within 3 time-steps (+/- 2 minutes) from the server
 // time-step.
 var tokenDelta = speakeasy.totp.verifyDelta({
@@ -65,7 +65,7 @@ var tokenDelta = speakeasy.totp.verifyDelta({
 
 #### Getting a time-based token for a custom time
 
-```js
+```javascript
 var token = speakeasy.totp({
   secret: secret.base32,
   encoding: 'base32',

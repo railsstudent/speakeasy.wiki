@@ -1,4 +1,4 @@
-[[◄ Back (State Manager)|Home]] `      ` [[Next (General Usage) ►|General Usage]]
+[[◄ Back (Display QR Code) ►|Display QR Code]] `      ` [[Next (General Usage for Time-Based Token) ►|General Usage for Time-Based Token]]
 
 #### Verifying the token
 
