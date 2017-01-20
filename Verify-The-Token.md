@@ -1,4 +1,4 @@
-[[◄ Back (State Manager)|Home]] `      ` [[Next (Multiple Named Views) ►|Multiple Named Views]]
+[[◄ Back (State Manager)|Home]] `      ` [[Next (General Usage) ►|General Usage]]
 
 #### Verifying the token
 
