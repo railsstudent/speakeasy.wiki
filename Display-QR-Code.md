@@ -1,3 +1,5 @@
+[[◄ Back (Two-Factor Usage)|Home]] `      ` [[Next (Verify The Token) ►|Verify The Token]]
+
 #### Displaying a QR code
 
 Next, we'll want to display a QR code to the user so they can scan in the secret into their app. Google Authenticator and similar apps take in a QR code that holds a URL with the protocol `otpauth://`, which you get automatically from `secret.otpauth_url`.
