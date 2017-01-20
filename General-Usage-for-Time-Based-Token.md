@@ -77,7 +77,7 @@ var token = speakeasy.totp({
 
 The default encoding (when `encoding` is not specified) is `ascii`.
 
-```js
+```javascript
 // Specifying an ASCII token for TOTP
 // (encoding is 'ascii' by default)
 var token = speakeasy.totp({
@@ -85,7 +85,7 @@ var token = speakeasy.totp({
 });
 ```
 
-```js
+```javascript
 // Specifying a hex token for TOTP
 var token = speakeasy.totp({
   secret: secret.hex,
@@ -97,7 +97,7 @@ var token = speakeasy.totp({
 
 The default hash algorithm is SHA1.
 
-```js
+```javascript
 // Specifying SHA256
 var token = speakeasy.totp({
   secret: secret.ascii,
@@ -105,7 +105,7 @@ var token = speakeasy.totp({
 });
 ```
 
-```js
+```javascript
 // Specifying SHA512
 var token = speakeasy.totp({
   secret: secret.ascii,
@@ -163,7 +163,8 @@ var token3 = speakeasy.totp({ secret: secret, time: 1453854005 }); // 222636
 // We can check the time at token 3, 1453853975, with token 1, but use a window of 2
 // With a time step of 30 seconds, this will check all tokens from 60 seconds
 // before the time to 60 seconds after the time
-speakeasy.totp.verifyDelta({ secret: secret, token: token1, window: 2, time: 1453854005 });
+speakeasy.totp.verifyDelta({ secret: secret, token: token1, window: 2,
+  time: 1453854005 });
 // => { delta: -2 }
 
 // This signifies that the given token, token1, is -2 steps away from
