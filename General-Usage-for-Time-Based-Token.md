@@ -82,11 +82,13 @@ var secret = speakeasy.generateSecret();
 // otpauth://totp/SecretKey?secret=<secret>
 
 // Use otpauthURL() to get a custom authentication URL for SHA512
-var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret', algorithm: 'sha512' });
+var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret',
+  algorithm: 'sha512' });
 // otpauth://totp/Name%20of%20Secret?secret=<secret>&algorithm=SHA512
 
 // Use otpauthURL() to get a custom authentication URL for SHA512
-var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret', algorithm: 'sha512', issuer:'Company', digits: 6 });
+var url = speakeasy.otpauthURL({ secret: secret.ascii, label: 'Name of Secret',
+  algorithm: 'sha512', issuer:'Company', digits: 6 });
 // otpauth://totp/Name%20of%20Secret?secret=<secret>&issuer=Company&algorithm=SHA512&digits=6
 
 // Pass URL into a QR code generator
